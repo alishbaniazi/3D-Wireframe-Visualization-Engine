@@ -78,12 +78,6 @@ The engine was built without relying on external graphics libraries, focusing in
 
 ---
 
-## Sample Output
-
-(Add screenshots or GIFs here.)
-
----
-
 ## Author
 
 Developed as a C++ graphics programming project to explore computer graphics, mathematical modeling, and rendering algorithms.
